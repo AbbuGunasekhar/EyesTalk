@@ -1,0 +1,5 @@
+{
+  "name": "Copy of EyesTalk",
+  "description": "An accessibility communication tool for paralysis patients using eye-blink detection integration, featuring text-to-speech, Telegram messaging, and entertainment.",
+  "requestFramePermissions": []
+}
